@@ -1,0 +1,9 @@
+{
+  "name": "jev",
+  "kind": "stdio",
+  "tier": "keyed",
+  "description": "TypeSafe Jev: классификация, сравнение, верификация суждений моделью",
+  "argv": ["bash", "-lc", "set -a; . \"$MCP_SECRETS\"; set +a; exec npx -y @jkudish/jev-mcp"],
+  "requiresEnv": ["OPENROUTER_API_KEY"],
+  "clients": ["omp", "opencode", "pi"]
+}

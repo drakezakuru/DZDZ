@@ -1,0 +1,26 @@
+# Local runtime and secrets
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+!.env.example
+*.log
+.runtime/
+.cache/
+dist/
+node_modules/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local databases and archives
+*.sqlite
+*.sqlite3
+*.db
+*.zip

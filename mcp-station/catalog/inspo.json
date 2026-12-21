@@ -1,0 +1,8 @@
+{
+  "name": "inspo",
+  "kind": "stdio",
+  "tier": "core",
+  "description": "архив реальных сайтов: референсы для UI",
+  "argv": ["npx", "-y", "inspo-mcp"],
+  "clients": ["omp", "opencode", "pi"]
+}

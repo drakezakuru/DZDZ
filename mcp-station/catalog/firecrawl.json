@@ -1,0 +1,9 @@
+{
+  "name": "firecrawl",
+  "kind": "stdio",
+  "tier": "keyed",
+  "description": "веб-скрейп, поиск и извлечение через Firecrawl",
+  "argv": ["bash", "-lc", "set -a; . \"$MCP_SECRETS\"; set +a; exec npx -y firecrawl-mcp"],
+  "requiresEnv": ["FIRECRAWL_API_KEY"],
+  "clients": ["omp", "opencode", "pi"]
+}

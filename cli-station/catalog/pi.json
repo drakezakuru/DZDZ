@@ -1,0 +1,26 @@
+{
+  "name": "pi",
+  "description": "pi coding agent — минимальный терминальный харнесс (команда pi)",
+  "home": "https://pi.dev",
+  "verify": { "command": "pi", "args": ["--version"] },
+  "methods": {
+    "linux": [
+      { "id": "npm", "requires": ["npm"], "argv": ["npm", "install", "-g", "--ignore-scripts", "@earendil-works/pi-coding-agent"] },
+      { "id": "script", "requires": ["curl"], "argv": ["sh", "-c", "curl -fsSL https://pi.dev/install.sh | sh"] },
+      { "id": "bun", "requires": ["bun"], "argv": ["bun", "install", "-g", "@earendil-works/pi-coding-agent"] }
+    ],
+    "darwin": [
+      { "id": "npm", "requires": ["npm"], "argv": ["npm", "install", "-g", "--ignore-scripts", "@earendil-works/pi-coding-agent"] },
+      { "id": "script", "requires": ["curl"], "argv": ["sh", "-c", "curl -fsSL https://pi.dev/install.sh | sh"] },
+      { "id": "bun", "requires": ["bun"], "argv": ["bun", "install", "-g", "@earendil-works/pi-coding-agent"] }
+    ],
+    "win32": [
+      { "id": "npm", "requires": ["npm"], "argv": ["npm", "install", "-g", "--ignore-scripts", "@earendil-works/pi-coding-agent"] },
+      { "id": "bun", "requires": ["bun"], "argv": ["bun", "install", "-g", "@earendil-works/pi-coding-agent"] }
+    ]
+  },
+  "notes": [
+    "На Windows pi работает через Git Bash (проверяет C:\\Program Files\\Git\\bin\\bash.exe, потом bash.exe в PATH); путь можно задать shellPath в ~/.pi/agent/settings.json.",
+    "MCP у pi нет — серверы даёт расширение pi-mcp-adapter (см. соседнюю станцию mcp-station)."
+  ]
+}

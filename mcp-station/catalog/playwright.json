@@ -1,0 +1,1 @@
+{"name":"playwright","kind":"stdio","tier":"core","browser":true,"description":"браузер через Playwright (официальный MCP Microsoft): автоматизация, формы, скриншоты, движок Chrome","argv":["npx","-y","@playwright/mcp@latest","--browser","chrome"],"clients":["omp","opencode","pi"]}

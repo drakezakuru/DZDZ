@@ -1,0 +1,32 @@
+{
+  "name": "opencode",
+  "description": "opencode CLI и сервис; в dev-канале ставит бинарь opencode2",
+  "home": "https://opencode.ai",
+  "verify": { "command": "opencode2", "args": ["--version"] },
+  "channels": {
+    "dev": { "tag": "dev", "hint": "dev-сборка: именно она даёт opencode2 и plugin API v2" },
+    "latest": { "tag": "latest", "hint": "стабильный релиз" }
+  },
+  "defaultChannel": "dev",
+  "methods": {
+    "linux": [
+      { "id": "npm-dev", "requires": ["npm"], "channel": "dev", "argv": ["npm", "install", "-g", "@opencode/cli@dev"] },
+      { "id": "npm-latest", "requires": ["npm"], "channel": "latest", "argv": ["npm", "install", "-g", "@opencode/cli@latest"] },
+      { "id": "script", "requires": ["curl"], "channel": "latest", "argv": ["sh", "-c", "curl -fsSL https://opencode.ai/install | bash"] }
+    ],
+    "darwin": [
+      { "id": "npm-dev", "requires": ["npm"], "channel": "dev", "argv": ["npm", "install", "-g", "@opencode/cli@dev"] },
+      { "id": "npm-latest", "requires": ["npm"], "channel": "latest", "argv": ["npm", "install", "-g", "@opencode/cli@latest"] },
+      { "id": "script", "requires": ["curl"], "channel": "latest", "argv": ["sh", "-c", "curl -fsSL https://opencode.ai/install | bash"] }
+    ],
+    "win32": [
+      { "id": "npm-dev", "requires": ["npm"], "channel": "dev", "argv": ["npm", "install", "-g", "@opencode/cli@dev"] },
+      { "id": "npm-latest", "requires": ["npm"], "channel": "latest", "argv": ["npm", "install", "-g", "@opencode/cli@latest"] }
+    ]
+  },
+  "notes": [
+    "Бинарь opencode2 и opencode — один и тот же файл; в пакете @opencode/cli объявлены оба имени (npm view @opencode/cli bin).",
+    "Официальный скрипт ставит релиз и умеет --version <v>; dev-сборки — только через npm-тег dev.",
+    "После установки/обновления сервис перечитывает конфиг только с рестартом: opencode2 service restart."
+  ]
+}

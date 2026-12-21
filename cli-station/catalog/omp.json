@@ -1,0 +1,22 @@
+{
+  "name": "omp",
+  "description": "oh-my-pi — форк pi с батарейками, команда omp",
+  "home": "https://omp.sh",
+  "verify": { "command": "omp", "args": ["--version"] },
+  "methods": {
+    "linux": [
+      { "id": "script", "requires": ["curl"], "argv": ["sh", "-c", "curl -fsSL https://omp.sh/install | sh"] },
+      { "id": "bun", "requires": ["bun"], "argv": ["bun", "install", "-g", "@oh-my-pi/pi-coding-agent"] },
+      { "id": "mise", "requires": ["mise"], "argv": ["mise", "use", "-g", "github:can1357/oh-my-pi"] }
+    ],
+    "darwin": [
+      { "id": "script", "requires": ["curl"], "argv": ["sh", "-c", "curl -fsSL https://omp.sh/install | sh"] },
+      { "id": "brew", "requires": ["brew"], "argv": ["brew", "install", "can1357/tap/omp"] },
+      { "id": "bun", "requires": ["bun"], "argv": ["bun", "install", "-g", "@oh-my-pi/pi-coding-agent"] }
+    ],
+    "win32": [
+      { "id": "script", "requires": ["pwsh"], "argv": ["pwsh", "-NoProfile", "-Command", "irm https://omp.sh/install.ps1 | iex"] },
+      { "id": "bun", "requires": ["bun"], "argv": ["bun", "install", "-g", "@oh-my-pi/pi-coding-agent"] }
+    ]
+  }
+}

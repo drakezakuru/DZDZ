@@ -1,0 +1,9 @@
+{
+  "name": "tavily",
+  "kind": "stdio",
+  "tier": "keyed",
+  "description": "веб-поиск и выкачка через Tavily",
+  "argv": ["bash", "-lc", "set -a; . \"$MCP_SECRETS\"; set +a; exec npx -y tavily-mcp"],
+  "requiresEnv": ["TAVILY_API_KEY"],
+  "clients": ["omp", "opencode", "pi"]
+}
