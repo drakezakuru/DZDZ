@@ -68,87 +68,11 @@
     "source": "firecrawl/skills"
   },
   {
-    "name": "firecrawl-agent",
-    "source": "firecrawl/skills"
-  },
-  {
-    "name": "firecrawl-company-directories",
-    "source": "firecrawl/skills"
-  },
-  {
-    "name": "firecrawl-competitive-intel",
-    "source": "firecrawl/skills"
-  },
-  {
     "name": "firecrawl-crawl",
     "source": "firecrawl/skills"
   },
   {
-    "name": "firecrawl-dashboard-reporting",
-    "source": "firecrawl/skills"
-  },
-  {
-    "name": "firecrawl-deep-research",
-    "source": "firecrawl/skills"
-  },
-  {
-    "name": "firecrawl-demo-walkthrough",
-    "source": "firecrawl/skills"
-  },
-  {
-    "name": "firecrawl-developer-index",
-    "source": "firecrawl/skills"
-  },
-  {
-    "name": "firecrawl-download",
-    "source": "firecrawl/skills"
-  },
-  {
-    "name": "firecrawl-interact",
-    "source": "firecrawl/skills"
-  },
-  {
-    "name": "firecrawl-knowledge-base",
-    "source": "firecrawl/skills"
-  },
-  {
-    "name": "firecrawl-knowledge-ingest",
-    "source": "firecrawl/skills"
-  },
-  {
-    "name": "firecrawl-lead-gen",
-    "source": "firecrawl/skills"
-  },
-  {
-    "name": "firecrawl-lead-research",
-    "source": "firecrawl/skills"
-  },
-  {
     "name": "firecrawl-map",
-    "source": "firecrawl/skills"
-  },
-  {
-    "name": "firecrawl-market-research",
-    "source": "firecrawl/skills"
-  },
-  {
-    "name": "firecrawl-monitor",
-    "source": "firecrawl/skills"
-  },
-  {
-    "name": "firecrawl-parse",
-    "source": "firecrawl/skills"
-  },
-  {
-    "name": "firecrawl-qa",
-    "source": "firecrawl/skills"
-  },
-  {
-    "name": "firecrawl-research-index",
-    "source": "firecrawl/skills"
-  },
-  {
-    "name": "firecrawl-research-papers",
     "source": "firecrawl/skills"
   },
   {
@@ -157,22 +81,6 @@
   },
   {
     "name": "firecrawl-search",
-    "source": "firecrawl/skills"
-  },
-  {
-    "name": "firecrawl-seo-audit",
-    "source": "firecrawl/skills"
-  },
-  {
-    "name": "firecrawl-shop",
-    "source": "firecrawl/skills"
-  },
-  {
-    "name": "firecrawl-website-design-clone",
-    "source": "firecrawl/skills"
-  },
-  {
-    "name": "firecrawl-workflows",
     "source": "firecrawl/skills"
   },
   {
@@ -264,31 +172,11 @@
     "source": "vibheksoni/stealth-browser-mcp"
   },
   {
-    "name": "tavily-best-practices",
-    "source": "tavily-ai/skills"
-  },
-  {
     "name": "tavily-cli",
     "source": "tavily-ai/skills"
   },
   {
-    "name": "tavily-crawl",
-    "source": "tavily-ai/skills"
-  },
-  {
-    "name": "tavily-dynamic-search",
-    "source": "tavily-ai/skills"
-  },
-  {
     "name": "tavily-extract",
-    "source": "tavily-ai/skills"
-  },
-  {
-    "name": "tavily-map",
-    "source": "tavily-ai/skills"
-  },
-  {
-    "name": "tavily-research",
     "source": "tavily-ai/skills"
   },
   {
