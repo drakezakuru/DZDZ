@@ -4,6 +4,10 @@
     "source": "sickn33/agentic-awesome-skills"
   },
   {
+    "name": "blockout-first",
+    "source": "своё: drakezakuru/harness (xQc/Honey Montana review)"
+  },
+  {
     "name": "bun-package-manager",
     "source": "secondsky/claude-skills"
   },
@@ -38,6 +42,10 @@
   {
     "name": "context-engineering",
     "source": "addyosmani/agent-skills"
+  },
+  {
+    "name": "core-loop-check",
+    "source": "своё: drakezakuru/harness (xQc/Honey Montana review)"
   },
   {
     "name": "debugging-and-error-recovery",
@@ -176,6 +184,10 @@
     "source": "sergiodxa/agent-skills"
   },
   {
+    "name": "impact-check",
+    "source": "своё: drakezakuru/harness (xQc/Honey Montana review)"
+  },
+  {
     "name": "install-script-generator",
     "source": "luongnv89/skills"
   },
@@ -194,6 +206,10 @@
   {
     "name": "mcp-security-audit",
     "source": "github/awesome-copilot"
+  },
+  {
+    "name": "negative-test-gate",
+    "source": "своё: drakezakuru/harness (xQc/Honey Montana review)"
   },
   {
     "name": "playwright-best-practices",
@@ -284,8 +300,16 @@
     "source": "obra/superpowers"
   },
   {
+    "name": "tuning-panel",
+    "source": "своё: drakezakuru/harness (xQc/Honey Montana review)"
+  },
+  {
     "name": "vercel-react-best-practices",
     "source": "vercel-labs/agent-skills"
+  },
+  {
+    "name": "vertical-slice-gate",
+    "source": "своё: drakezakuru/harness (xQc/Honey Montana review)"
   },
   {
     "name": "web-scraping",
